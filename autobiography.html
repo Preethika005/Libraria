@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body{
+          background-color: beige;
+        }
+        .card-img-top {
+            height: 400px;
+        }
+
+        .card {
+            display: inline-block;
+        }
+
+        .card-title {
+            font-weight: bold;
+        }
+
+        .btn {
+            background-color: green;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: darkgreen;
+            color: white;
+        }
+
+        .flex-container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            height: 1170px;
+            width: 1439px;
+            margin-left: 80px;
+        }
+
+        .lead {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: #2c3e50;
+            padding: 20px;
+            background-color: antiquewhite;
+            color: black;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            margin: 20px auto;
+            width: 80%;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+        h1{
+          color:rgb(98, 4, 22);
+          text-align: center;
+          font-weight: bolder;
+          text-decoration: underline;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+  <h1>Autobiography</h1>
+  <p class="lead text-center">
+    Step into the inspiring world of Autobiographies, where real-life stories come to life through the words of those who lived them. These books provide a personal glimpse into the experiences, challenges, and triumphs of individuals from all walks of life. Whether it's a tale of overcoming adversity, achieving greatness, or reflecting on life's lessons, autobiographies offer readers a powerful and authentic connection to the author's journey.Ready to walk in someone else's shoes?
+  </p>
+    <div class="flex-container">
+        <div class="card" style="width: 18rem;">
+            <img src="images/franklins biography.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Franklin's Autobiography</h5>
+              <p class="card-text">By Benjamin Franklin</p>
+              <a href="books/Autobiography-of-Benjamin-Franklin.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/leonardo da vinci.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Leonardo da Vinci</h5>
+              <p class="card-text">By Sigmund Freud</p>
+              <a href="books/Leonardo-da-Vinci.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/alexander the great.jpg" class="card-img-top" >
+            <div class="card-body">
+              <h5 class="card-title">Alexander the Great</h5>
+              <p class="card-text">By Jacob Abbott</p>
+              <a href="books/Alexander-the-Great.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/jesus the christ.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Jesus the Christ</h5>
+              <p class="card-text">By James E. Talmage</p>
+              <a href="books/Jesus-the-Christ.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/napolean bonaparte.jpg" class="card-img-top" >
+            <div class="card-body">
+              <h5 class="card-title">Napoleon Bonaparte</h5>
+              <p class="card-text">By John S. C. Abbott</p>
+              <a href="books/Napoleon-Bonaparte.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+          <img src="images/admiral farragut.jpg" class="card-img-top" >
+          <div class="card-body">
+            <h5 class="card-title">Admiral Farragut</h5>
+            <p class="card-text">by Alfred Thayer Mahan</p>
+            <a href="books/Admiral-Farragut.pdf" target="_blank" class="btn btn-primary">Read book</a>
+          </div>
+       </div>
+        
+    </div>
+</body>
+</html>

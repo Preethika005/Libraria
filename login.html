@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOGIN PAGE</title>
+    <style>
+      body {
+        text-align: center;
+        margin: 50px 400px;
+        border: 5px solid white;
+        font-size: larger;
+        padding: 50px;
+        border-radius: 20px;
+        background-image: url("https://img.freepik.com/premium-photo/product-presentation-wooden-table-with-background-empty-bookshelf-library_172251-444.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+      }
+      h3 {
+        font-size: 50px;
+        text-decoration: underline;
+        color: burlywood;
+      }
+      p {
+        font-size: 40px;
+        color: white;
+      }
+      input {
+        height: 50px;
+        width: 250px;
+        font-size: 25px;
+      }
+      button {
+        height: 40px;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 10px;
+      }
+      button:hover {
+        background-color: rgb(132, 230, 132);
+      }
+      .checkbox {
+        height: 25px;
+        width: 25px;
+      }
+      .show {
+        font-size: 25px;
+        text-decoration: none;
+        display: inline;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h3>Login to Account</h3>
+      <p><b>User Name:</b></p>
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="Enter Username" required />
+        <br /><br />
+        <p><b>Password:</b></p>
+        <input id="password" type="password" placeholder="Enter Password" required />
+        <br /><br />
+        <input class="checkbox" type="checkbox" onclick="togglePasswordVisibility()" />
+        <p class="show"><b>Show Password</b></p>
+        <br />
+        <button type="submit" class="loginbtn">Login</button>
+        <button type="button" class="registerbtn">New User? Register Free</button>
+      </form>
+    </div>
+
+    <script>
+      document.querySelector(".registerbtn").onclick = () => {
+        location.href = "register.html";
+      };
+
+      document.getElementById("loginForm").addEventListener("submit", async (event) => {
+        event.preventDefault(); 
+
+        const username = document.getElementById("username").value.trim();
+        const password = document.getElementById("password").value.trim();
+
+        if (!username || !password) {
+          alert("Please enter both username and password.");
+          return;
+        }
+
+        try {
+          const response = await fetch("http://localhost:7000/api/login", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ username, password }),
+          });
+
+          const data = await response.json();
+
+          if (response.ok) {
+            sessionStorage.setItem("loggedIn", true);
+
+            alert("Login successful!");
+            location.href = "newgenres.html"; 
+          } else {
+            alert(data.message || "Login failed. Please try again.");
+          }
+        } catch (error) {
+          alert("An error occurred: " + error.message);
+        }
+      });
+      function togglePasswordVisibility() {
+        const passwordField = document.getElementById("password");
+        passwordField.type = passwordField.type === "password" ? "text" : "password";
+      }
+    </script>
+  </body>
+</html>

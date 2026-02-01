@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body{
+          background-color: beige;
+        }
+        .card-img-top {
+            height: 400px;
+        }
+        .card {
+            display: inline-block;
+        }
+        .card-title {
+            font-weight: bold;
+        }
+        .btn {
+            background-color: green;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: darkgreen;
+            color: white;
+        }
+        .flex-container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            height: 1170px;
+            width: 1439px;
+            margin-left: 80px;
+        }
+        .lead {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: #2c3e50;
+            padding: 20px;
+            background-color: antiquewhite;
+            color: black;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            margin: 20px auto;
+            width: 80%;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+        h1{
+          color:rgb(98, 4, 22);
+          text-align: center;
+          font-weight: bolder;
+          text-decoration: underline;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+  <h1>Science Fiction</h1>
+  <p class="lead text-center">
+    Step into the imaginative world of Science Fiction, where the boundaries of reality are pushed, and the possibilities of the future are explored. Sci-fi books offer thrilling adventures set in distant galaxies, alternate dimensions, or on Earth’s far-future horizon. These stories combine technology, exploration, and human ingenuity to create worlds that challenge our perceptions of what’s possible. Whether you're diving into space travel, artificial intelligence, or time travel, science fiction offers endless excitement and thought-provoking ideas.Ready to embark on a journey to the stars or into the future?
+  </p>
+    <div class="flex-container">
+        <div class="card" style="width: 18rem;">
+            <img src="images/28  days.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">28 Days</h5>
+              <p class="card-text">By 
+                Sue Parritt</p>
+              <a href="books/28-Days.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/war of animals.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">War Of The Animals</h5>
+              <p class="card-text">by 
+                Jonathan DeCoteau</p>
+              <a href="books/War-Of-The-Animals-.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/genesis.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Genesis</h5>
+              <p class="card-text">by 
+                Nicolette Fuller</p>
+              <a href="books/Genesis.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/navigator.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">The Navigator</h5>
+              <p class="card-text">by 
+                PM Johnson</p>
+              <a href="books/The-Navigator.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/call of goddess.jpeg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Call of the Goddess</h5>
+              <p class="card-text">by 
+                Elizabeth N. Love</p>
+              <a href="books/Call-of-the-Goddess.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/dragon lady.jpeg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">The Dragon Lady</h5>
+              <p class="card-text">by 
+                Angelique S. Anderson</p>
+              <a href="books/The-Dragon-Lady.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/playing in rain.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Playing in The Rain</h5>
+              <p class="card-text">by 
+                Sandra. J. Jackson</p>
+              <a href="books/Playing-in-The-Rain.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/totems fall.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">When Totems Fall</h5>
+              <p class="card-text">by 
+                Wayne C Stewart</p>
+              <a href="books/When-Totems-Fall.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

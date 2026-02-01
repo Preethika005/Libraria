@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body{
+          background-color: beige;
+        }
+        .card-img-top {
+            height: 400px;
+        }
+
+        .card {
+            display: inline-block;
+        }
+
+        .card-title {
+            font-weight: bold;
+        }
+
+        .btn {
+            background-color: green;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: darkgreen;
+            color: white;
+        }
+
+        .flex-container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            height: 1170px;
+            width: 1439px;
+            margin-left: 80px;
+        }
+
+        .lead {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: #2c3e50;
+            padding: 20px;
+            background-color: antiquewhite;
+            color: black;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            margin: 20px auto;
+            width: 80%;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+        h1{
+          color:rgb(98, 4, 22);
+          text-align: center;
+          font-weight: bolder;
+          text-decoration: underline;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+  <h1>Psychology</h1>
+  <p class="lead text-center">
+    Step into the fascinating world of Psychology, where the complexities of the human mind and behavior are explored in ways that are both enlightening and thought-provoking. Psychology books offer insights into how we think, feel, and act, revealing the mysteries behind our actions and emotions. Whether it's understanding mental health, exploring cognitive processes, or learning about human relationships, these books provide valuable knowledge about ourselves and the world around us.Ready to explore the inner workings of the human mind?
+  </p>
+    <div class="flex-container">
+        <div class="card" style="width: 18rem;">
+            <img src="images/Love for a Deaf Rebel eBook Edition.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Love for a Deaf Rebel</h5>
+              <p class="card-text">By Derrick King</p>
+              <a href="books/Love-for-a-Deaf-Rebel.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/loss of reason.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Loss Of Reason</h5>
+              <p class="card-text">By 
+                Miles A. Maxwell</p>
+              <a href="books/Loss-Of-Reason.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/criminal psychology.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Criminal Psychology</h5>
+              <p class="card-text">by Hans Gross</p>
+              <a href="books/Criminal-Psychology.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/the psychology of beauty.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">The Psychology of Beauty</h5>
+              <p class="card-text">by 
+                Ethel D. Puffer</p>
+              <a href="books/The-Psychology-of-Beauty.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/psychology and parenthood.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Psychology and parenthood</h5>
+              <p class="card-text">by 
+                H. Addington Bruce</p>
+              <a href="books/Psychology-and-parenthood.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/dream psychology.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Dream Psychology</h5>
+              <p class="card-text">by 
+                Sigmund Freud</p>
+              <a href="books/Dream-Psychology.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/psychology and achievement.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Psychology and Achievement</h5>
+              <p class="card-text">by 
+                Warren Hilton</p>
+              <a href="books/Psychology-and-Achievement.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/a beginners psychology.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">A Beginner's Psychology</h5>
+              <p class="card-text">by 
+                Edward Bradford Titchener</p>
+              <a href="books/A-Beginner's-Psychology.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

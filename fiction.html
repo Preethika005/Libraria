@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body{
+          background-color: beige;
+        }
+        .card-img-top {
+            height: 400px;
+        }
+
+        .card {
+            display: inline-block;
+        }
+
+        .card-title {
+            font-weight: bold;
+        }
+
+        .btn {
+            background-color: green;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: darkgreen;
+            color: white;
+        }
+
+        .flex-container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            height: 1170px;
+            width: 1439px;
+            margin-left: 80px;
+        }
+
+        .lead {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: #2c3e50;
+            padding: 20px;
+            background-color: antiquewhite;
+            color: black;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            margin: 20px auto;
+            width: 80%;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+        h1{
+          color:rgb(98, 4, 22);
+          text-align: center;
+          font-weight: bolder;
+          text-decoration: underline;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+  <h1>Fiction</h1>
+  <p class="lead text-center">
+    Step into the captivating world of Fiction, where imagination runs wild, and stories come to life. Fiction books transport readers to different times, places, and realities, offering endless possibilities. Whether it's a heartwarming tale, a thrilling mystery, or a fantastical adventure, fiction provides a chance to escape, explore, and experience the full range of human emotions.Ready to lose yourself in a good story?
+  </p>
+    <div class="flex-container">
+        <div class="card" style="width: 18rem;">
+            <img src="images/crime and punishment.jpg" class="card-img-top" >
+             <div class="card-body">
+              <h5 class="card-title">Crime and Punishment</h5>
+              <p class="card-text">By Fyodor Dostoevsky</p>
+              <a href="books/Crime-and-Punishment-.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/the time machine.jpg" class="card-img-top" >
+            <div class="card-body">
+              <h5 class="card-title">The Time Machine</h5>
+              <p class="card-text">By H.G. Wells</p>
+              <a href="books/The-Time-Machine.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/no room for regret.jpg" class="card-img-top" >
+            <div class="card-body">
+              <h5 class="card-title">No Room For Regret</h5>
+              <p class="card-text">By Jane McCulloch</p>
+              <a href="books/No-Room-For-Regret.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/Starstruck-Generic.jpg" class="card-img-top" >
+            <div class="card-body">
+              <h5 class="card-title">Starstruck</h5>
+              <p class="card-text">By S.E. Anderson</p>
+              <a href="books/Starstruck-The-Moon-and-the-Stars-1-Werewolf-Shifter-Romance.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/american humorous stories.jpg" class="card-img-top" >
+            <div class="card-body">
+              <h5 class="card-title">American Humorous Stories</h5>
+              <p class="card-text">By Various Authors</p>
+              <a href="books/The-Best-American-Humorous-Short-Stories.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/the novel of the white powder.jpg" class="card-img-top" >
+            <div class="card-body">
+              <h5 class="card-title">The Novel of the White Powder</h5>
+              <p class="card-text">By Arthur Machen</p>
+              <a href="books/The-Novel-of-the-White-Powder.pdf" target="_blank" class="btn btn-primary">Read book</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ's</title>
+    <style>
+        #faqs {
+  font-family: Arial, sans-serif;
+}
+
+#faqs h2 {
+  font-size: 2rem;
+}
+
+#faqs h4 {
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+#faqs h4:hover {
+  color: #003d99;
+}
+
+#faqs p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+#faqs h4.active {
+  color: #003d99; 
+  font-weight: bold;
+}
+
+#faqs p {
+  display: none; 
+  margin-top: 10px;
+}
+#faqs h2{
+    color: #003d99;
+}
+    </style>
+</head>
+<body>
+    <section id="faqs" style="background-color: #f9f9f9; padding: 40px;">
+        <div style="max-width: 1200px; margin: auto;">
+          <h2 style="text-align: center; color: #333; margin-bottom: 20px;color:#001a40;">Frequently Asked Questions</h2>
+          <div style="margin-bottom: 15px;">
+            <h4 style="color: #0056b3; cursor: pointer;">1. What is Libraria?</h4>
+            <p style="color: #555; margin-left: 20px;">A Libraria is an online platform where users can access, read, and download books for free.</p>
+          </div>
+          <div style="margin-bottom: 15px;">
+            <h4 style="color: #0056b3; cursor: pointer;">2. Do I need to register to access the books?</h4>
+            <p style="color: #555; margin-left: 20px;">Yes registration is required to browse and download free books.</p>
+          </div>
+          <div style="margin-bottom: 15px;">
+            <h4 style="color: #0056b3; cursor: pointer;">3. Are the books truly free?</h4>
+            <p style="color: #555; margin-left: 20px;">Yes! All the books in our library are completely free, and we ensure they are either in the public domain or shared with permission from authors.</p>
+          </div>
+          <div style="margin-bottom: 15px;">
+            <h4 style="color: #0056b3; cursor: pointer;">4. Can I download books in different formats?</h4>
+            <p style="color: #555; margin-left: 20px;">Yes, books are available in multiple formats like PDF, EPUB, and MOBI to suit different devices.</p>
+          </div>
+          <div style="margin-bottom: 15px;">
+            <h4 style="color: #0056b3; cursor: pointer;">5. How can I contribute to the library?</h4>
+            <p style="color: #555; margin-left: 20px;">You can contribute by sharing our platform with others, or providing feedback to improve the library.</p>
+          </div>
+          <div>
+            <h4 style="color: #0056b3; cursor: pointer;">6. Who can I contact for further questions?</h4>
+            <p style="color: #555; margin-left: 20px;">You can email us at <a href="mailto:preethikar3005@gmail.com" style="color: #0056b3;">preethikar3005@gmail.com</a>.</p>
+          </div>
+        </div>
+      </section>
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+  const faqHeaders = document.querySelectorAll("#faqs h4");
+  faqHeaders.forEach((header) => {
+    header.addEventListener("click", function () {
+      const answer = this.nextElementSibling;
+      if (answer.style.display === "block") {
+        answer.style.display = "none";
+      } else {
+        answer.style.display = "block";
+      }
+      this.classList.toggle("active");
+    });
+  });
+});
+      </script>
+</body>
+</html>

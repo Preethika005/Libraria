@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+    <style>
+      body{
+        width:100%;
+      }
+      footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+      }
+      .navbar {
+        height: 80px; 
+        padding: 0 20px; 
+        font-size: 1.2rem; 
+    }
+    .navbar-brand {
+        font-size: 35px; 
+    }
+    .navbar-nav .nav-link {
+        padding: 0 15px; 
+    }
+    .form-control {
+        height: 40px; 
+    }
+    .btn {
+        height: 40px;
+    }
+      .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 20px;
+        }
+        .logo-container img {
+            width: 200px;
+            height:200px;
+        }
+        .welcome-message {
+            max-width: 60%;
+            padding: 10px 20px;
+            margin-right:280px;
+            text-align: left;
+            color: #333;
+            font-family: 'Arial', sans-serif;
+        }
+        .welcome-message h2 {
+          font-size: 80px;
+        color: #0056b3;
+        font-weight: bold;
+        margin-bottom: 10px; 
+        text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        .nav-item{
+          font-size: 22px;
+        }
+        .home{
+          height:550px;
+          width:500px;
+          display:block;
+          margin-left: 1185px;
+          border-radius: 15px;
+        }
+        .lead {
+          position:absolute;
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: #2c3e50;
+            padding: 20px;
+            background-color: antiquewhite;
+            color: black;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            margin-right:550px;
+            margin-left:30px;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+        .services-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin: 20px;
+            height: 800px;
+        }
+        .service-item {
+            text-align: center;
+        }
+        .service-item img {
+            width: 300px;
+            height: 300px;
+            border-radius: 100%;
+        }
+        .service-item h5 {
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        .back-to-top {
+            bottom: 20px;
+            right: 20px;
+            background-color: #2c5d63;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .back-to-top:hover {
+            background-color: #3b7a74;
+        }
+        #searchBox{
+            width: 300px;
+        }
+        .footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f8f8f8;
+    padding: 20px 40px;
+    border-top: 1px solid #ccc;
+}
+.footer-section {
+    flex: 1;
+    margin: 0 20px;
+}
+.footer-section h3 {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 10px;
+}
+.footer-section p, .footer-section a {
+    font-size: 0.9em;
+    color: #555;
+    text-decoration: none;
+}
+.footer-section a:hover {
+    text-decoration: underline;
+}
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+.social-icons img {
+    width: 30px;
+    height: 30px;
+}
+.email-signup {
+    background-color: #004085;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+.email-signup:hover {
+    background-color: #003366;
+}
+.footer-bottom {
+    text-align: center;
+    background-color: #f8f8f8;
+    padding: 10px 0;
+    font-size: 0.8em;
+    color: #555;
+    border-top: 1px solid #ccc;
+}
+    </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary"data-bs-theme="dark" >
+    <div class="container-fluid">
+      <a class="navbar-brand" href="home1.html">LIBRARIA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="aboutus.html">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active " href="login.html">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active " href="register.html">Register</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="newgenres.html">Books</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="contact.html">Contact Us</a>
+          </li>
+        </ul>
+        <!-- <form class="d-flex search-form" role="search" onsubmit="return handleSearch(event)">
+          <input id="searchBox" class="form-control me-2" type="search" placeholder="Search your favourite genre here..." aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search </button>
+        </form>
+        <div id="results"></div> -->
+      </div>
+    </div>
+  </nav>
+  <div class="header-container">
+    <div class="logo-container">
+        <img src="images/libraria.png" alt="Libraria Logo">
+    </div>
+    <div class="welcome-message">
+        <h2>Welcome to Libraria!!</h2>
+    </div>
+</div>
+<p class="lead text-center">Libraria is a digital treasure trove that brings the joy of reading to your fingertips. With thousands of titles spanning various genres, from timeless classics to the latest bestsellers, it offers something for everyone. Unlike traditional libraries,Libraria is accessible anytime, anywhere—whether you're at home, on the go, or relaxing at a cafe. It eliminates the need for physical bookshelves, giving readers the freedom to carry an entire library in their pockets. With features like advanced search, instant downloads, and adjustable reading settings,this site provide a seamless and personalized reading experience. They also contribute to sustainability by reducing paper consumption, making them an eco-friendly choice for book lovers. Whether you're a casual reader or a passionate bibliophile, Libraria is the perfect companion for discovering, learning, and growing through the power of books.Libraria is more than just a collection of digital books—it is a companion for lifelong learning, a portal to imaginative worlds, and a bridge connecting readers across the globe. Whether you're a casual reader seeking relaxation, a student diving deep into research, or a bibliophile exploring rare treasures, this site is your ultimate partner in discovering, learning, and growing through the power of stories and knowledge.</p>
+<br>
+  <img class="home" src="images/1.jpg">
+  <br>
+  <div class="services-container">
+    <div class="service-item">
+        <img src="images/24 by 7.jpg" >
+        <br>
+        <h4>24/7 Accessibility</h5>
+    </div>
+    <div class="service-item">
+      <img src="images/time save.jpg" >
+      <h4>Time-Saving</h5>
+    </div>
+    <div class="service-item">
+      <img src="images/instant access.png" >
+      <h4>Instant Access</h5>
+  </div>
+  <div class="service-item">
+    <img src="images/global reach.jpg" >
+    <h4>Global Reach</h5>
+</div>
+<div class="service-item">
+  <img src="images/cost.jpg">
+  <h4>Cost Effective</h5>
+</div>
+<div class="service-item">
+  <img src="images/boy-reading-book.png" >
+  <h4>Customizable Reading Experience</h5>
+</div>
+<div class="service-item">
+  <img src="images/convenient.png" >
+  <h4>Convenience</h5>
+</div>
+<div class="service-item">
+  <img src="images/book collection.jpg">
+  <br>
+  <h4>Vast Collection of Resources</h5>
+</div>
+<div class="service-item">
+  <img src="images/sharing.png">
+  <h4>Collaboration and Sharing</h5>
+</div>
+<div class="service-item">
+  <img src="images/online books.jpeg">
+  <h4>Eco-Friendly</h5>
+</div>
+</div>
+<button class="back-to-top" onclick="scrollToTop()">Back to Top</button>
+<footer style="background-color: #333; color: #fff; padding: 20px; text-align: center;">
+  <div style="max-width: 1200px; margin: auto;">
+    <div style="margin-bottom: 15px;">
+      <h4>About Us</h4>
+      <p style="font-size: larger;">Our mission is to inspire and empower the community through knowledge and resources.</p>
+    </div>
+    <div style="margin-bottom: 15px;">
+      <a href="aboutus.html" style="color: #fff; margin-right: 10px; text-decoration: none;font-size: larger;">About</a> |
+      <a href="contact.html" style="color: #fff; margin-left: 10px; margin-right: 10px;text-decoration: none;font-size: larger;">Contact</a> |
+      <a href="faqs.html" style="color: #fff; margin-left: 10px;text-decoration: none;font-size: larger;">FAQs</a>
+    </div>
+    <div style="margin-bottom: 15px;">
+      <p style="font-size: larger;">Email: preethikar3005@gmail.com</p>
+      <p style="font-size: larger;">Phone: +91 7659007491</p>
+    </div>
+    <div>
+      <p style="font-size: larger;">&copy; 2024 Libraria. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+  <script>
+    function scrollToTop() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    }
+</script>
+</body>
+</html>

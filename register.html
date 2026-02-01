@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>REGISTER</title>
+  <style>
+    body {
+      height:100%;
+      text-align: center;
+      margin: 50px 400px 50px 350px;
+      border: 5px solid white;
+      background-image: url("https://img.freepik.com/premium-photo/product-presentation-wooden-table-with-background-empty-bookshelf-library_172251-444.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+    h3 {
+      font-size: 50px;
+      text-decoration: underline;
+      color: burlywood;
+    }
+    p {
+      font-size: 40px;
+      color: white;
+    }
+    button {
+      height: 60px;
+      width: 100px;
+      font-size: 25px;
+    }
+    input {
+      text-align: center;
+      font-size: 25px;
+    }
+    input[type="button"] {
+      height: 60px;
+      width: 100px;
+      font-size: 25px;
+    }
+  </style>
+</head>
+<body>
+  <h3>User Registration Page</h3>
+  <form id="registrationForm">
+    <p>Name: &nbsp;<input type="text" id="name" /></p>
+    <p>Email: <input type="text" id="email" /></p>
+    <p>Mobile: <input type="text" id="mobile" /></p>
+    <p>User Name:<input type="text" id="username" /></p>
+    <p>Password: <input type="password" id="password" /></p>
+    <p>Confirm Password: <input type="password" id="confirmPassword" /></p>
+    <input type="button" onclick="myFunction()" value="Reset" />
+    <button type="submit">Submit</button>
+  </form>
+  <script>
+    document
+      .getElementById("registrationForm")
+      .addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const mobile = document.getElementById("mobile").value.trim();
+        const username = document.getElementById("username").value.trim();
+        const password = document.getElementById("password").value;
+        const confirmPassword = document.getElementById("confirmPassword").value;
+
+        if (password !== confirmPassword) {
+          alert("Passwords do not match. Please re-enter.");
+          return;
+        }
+
+        if (name && email && mobile && username && password) {
+          try {
+            const response = await fetch("http://127.0.0.1:7000/api/register", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ name, email, mobile, username, password }),
+            });
+
+            if (response.ok) {
+              alert("Registration successful!");
+              location.href = "login.html";
+            } else {
+              alert("Error during registration. Please try again.");
+            }
+          } catch (error) {
+            alert("An error occurred: " + error.message);
+          }
+        } else {
+          alert("Please fill in all fields.");
+        }
+      });
+
+    function myFunction() {
+      document.getElementById("registrationForm").reset();
+    }
+  </script>
+</body>
+</html>
